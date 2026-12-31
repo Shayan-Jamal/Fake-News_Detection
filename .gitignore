@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+Fake.csv
+True.csv
+
+models/*.pkl
